@@ -1,0 +1,539 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+
+{% block title %}
+
+Paróquia Nossa Senhora das Dores - Lubango
+
+{% endblock %}
+
+{% block content %}
+
+
+        <!-- Carousel Start -->
+        <div class="header-carousel owl-carousel">
+            <div class="header-carousel-item">
+                <img src="{% static 'img/carousel-2.jpeg' %}" class="img-fluid w-100" alt="Igreja Nossa Senhora das Dores">
+                <div class="carousel-caption">
+                    <div class="carousel-caption-content p-3">
+                        <h5 class="text-white text-uppercase fw-bold mb-4" style="letter-spacing: 3px;">Paróquia Católica</h5>
+                        <h1 class="display-1 text-capitalize text-white mb-4">Nossa Senhora das Dores</h1>
+                        <p class="mb-5 fs-5">Comunidade de fé servindo Lubango desde 1952</p>
+                        <a class="btn btn-primary rounded-pill text-white py-3 px-5" href="#">Horários de Missa</a>
+                    </div>
+                </div>
+            </div>
+            <div class="header-carousel-item">
+                <img src="{% static 'img/carousel-1.jpeg' %}" class="img-fluid w-100" alt="Celebração Eucarística">
+                <div class="carousel-caption">
+                    <div class="carousel-caption-content p-3">
+                        <h5 class="text-white text-uppercase fw-bold mb-4" style="letter-spacing: 3px;">Viva sua fé</h5>
+                        <h1 class="display-1 text-capitalize text-white mb-4">Participe das nossas celebrações</h1>
+                        <p class="mb-5 fs-5">Uma comunidade acolhedora que vive o amor de Cristo</p>
+                        <a class="btn btn-primary rounded-pill text-white py-3 px-5" href="#">Junte-se a nós</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Carousel End -->
+    </div>
+    <!-- Navbar & Hero End -->
+
+    <!-- Ministérios Start -->
+    <div class="container-fluid service py-5">
+        <div class="container py-5">
+            <div class="section-title mb-5 wow fadeInUp" data-wow-delay="0.2s">
+                <div class="sub-style">
+                    <h4 class="sub-title px-3 mb-0">Nossos Ministérios</h4>
+                </div>
+                <h1 class="display-3 mb-4">Servindo a Comunidade com Amor</h1>
+                <p class="mb-0">A Paróquia Nossa Senhora das Dores oferece diversos ministérios e grupos para fortalecer sua fé e servir a comunidade.</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="service-item rounded">
+                       <div class="service-img rounded-top">
+                            <img src="{% static 'img/service-1.jpg' %}" class="img-fluid rounded-top w-100" alt="Catequese">
+                       </div>
+                        <div class="service-content rounded-bottom bg-light p-4">
+                            <div class="service-content-inner">
+                                <h5 class="mb-4">Catequese</h5>
+                                <p class="mb-4">Formação cristã para crianças, jovens e adultos preparando para os sacramentos.</p>
+                                <a href="#" class="btn btn-primary rounded-pill text-white py-2 px-4 mb-2">Saiba Mais</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="service-item rounded">
+                       <div class="service-img rounded-top">
+                            <img src="{% static 'img/service-2.jpg' %}" class="img-fluid rounded-top w-100" alt="Pastoral da Caridade">
+                       </div>
+                        <div class="service-content rounded-bottom bg-light p-4">
+                            <div class="service-content-inner">
+                                <h5 class="mb-4">Pastoral da Caridade</h5>
+                                <p class="mb-4">Ações sociais e assistência aos mais necessitados da nossa comunidade.</p>
+                                <a href="#" class="btn btn-primary rounded-pill text-white py-2 px-4 mb-2">Saiba Mais</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="service-item rounded">
+                       <div class="service-img rounded-top">
+                            <img src="{% static 'img/service-3.jpg' %}" class="img-fluid rounded-top w-100" alt="Coral">
+                       </div>
+                        <div class="service-content rounded-bottom bg-light p-4">
+                            <div class="service-content-inner">
+                                <h5 class="mb-4">Coral Litúrgico</h5>
+                                <p class="mb-4">Ministério de música que anima nossas celebrações eucarísticas.</p>
+                                <a href="#" class="btn btn-primary rounded-pill text-white py-2 px-4 mb-2">Saiba Mais</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.7s">
+                    <div class="service-item rounded">
+                       <div class="service-img rounded-top">
+                            <img src="{% static 'img/service-4.jpg' %}" class="img-fluid rounded-top w-100" alt="Juventude">
+                       </div>
+                        <div class="service-content rounded-bottom bg-light p-4">
+                            <div class="service-content-inner">
+                                <h5 class="mb-4">Pastoral da Juventude</h5>
+                                <p class="mb-4">Grupo de jovens que vivem e compartilham sua fé de forma dinâmica.</p>
+                                <a href="#" class="btn btn-primary rounded-pill text-white py-2 px-4 mb-2">Saiba Mais</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 text-center wow fadeInUp" data-wow-delay="0.2s">
+                    <a class="btn btn-primary rounded-pill text-white py-3 px-5" href="#">Ver Todos Ministérios</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Ministérios End -->
+
+    <!-- Sobre Nós Start -->
+    <div class="container-fluid about bg-light py-5">
+        <div class="container py-5">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5 wow fadeInLeft" data-wow-delay="0.2s">
+                    <div class="about-img pb-5 ps-5">
+                        <img src="{% static 'img/carousel-2.jpeg' %}" class="img-fluid rounded w-100" style="object-fit: cover;" alt="História da Paróquia">
+                        <div class="about-img-inner">
+                            <img src="{% static 'img/about-2.jpg' %}" class="img-fluid rounded-circle w-100 h-100" alt="Pároco Atual">
+                        </div>
+                        <div class="about-experience">70 anos de história</div>
+                    </div>
+                </div>
+                <div class="col-lg-7 wow fadeInRight" data-wow-delay="0.4s">
+                    <div class="section-title text-start mb-5">
+                        <h4 class="sub-title pe-3 mb-0">Nossa História</h4>
+                        <h1 class="display-3 mb-4">Paróquia Nossa Senhora das Dores</h1>
+                        <p class="mb-4">Fundada em 1952, nossa paróquia tem sido um farol de fé na cidade do Lubango. Somos uma comunidade católica vibrante que busca viver os valores do Evangelho e servir nossa cidade com amor e dedicação.</p>
+                        <div class="mb-4">
+                            <p class="text-secondary"><i class="fa fa-check text-primary me-2"></i> Celebrações diárias e missas dominicais</p>
+                            <p class="text-secondary"><i class="fa fa-check text-primary me-2"></i> Atendimento de confissões regulares</p>
+                            <p class="text-secondary"><i class="fa fa-check text-primary me-2"></i> Atividades pastorais para todas as idades</p>
+                        </div>
+                        <a href="#" class="btn btn-primary rounded-pill text-white py-3 px-5">Conheça Nossa História</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Sobre Nós End -->
+
+    <!-- Horários Start -->
+    <div class="container-fluid feature py-5">
+        <div class="container py-5">
+            <div class="section-title mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="sub-style">
+                    <h4 class="sub-title px-3 mb-0">Horários</h4>
+                </div>
+                <h1 class="display-3 mb-4">Celebrações e Atendimentos</h1>
+                <p class="mb-0">Confira os horários das nossas atividades e celebrações</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="row-cols-1 feature-item p-4">
+                        <div class="col-12">
+                            <div class="feature-icon mb-4">
+                                <div class="p-3 d-inline-flex bg-white rounded">
+                                    <i class="fas fa-church fa-4x text-primary"></i>
+                                </div>
+                            </div>
+                            <div class="feature-content d-flex flex-column">
+                                <h5 class="mb-4">Missas</h5>
+                                <p class="mb-0">
+                                    <strong>Domingo:</strong> 7h, 9h, 11h, 18h<br>
+                                    <strong>Sábado:</strong> 18h (Missa antecipada)<br>
+                                    <strong>Dia de semana:</strong> 7h e 18h
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="row-cols-1 feature-item p-4">
+                        <div class="col-12">
+                            <div class="feature-icon mb-4">
+                                <div class="p-3 d-inline-flex bg-white rounded">
+                                    <i class="fas fa-cross fa-4x text-primary"></i>
+                                </div>
+                            </div>
+                            <div class="feature-content d-flex flex-column">
+                                <h5 class="mb-4">Confissões</h5>
+                                <p class="mb-0">
+                                    <strong>Quarta e Sexta:</strong> 17h-18h<br>
+                                    <strong>Sábado:</strong> 9h-10h e 17h-18h<br>
+                                    <strong>Ou por marcação</strong>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="row-cols-1 feature-item p-4">
+                        <div class="col-12">
+                            <div class="feature-icon mb-4">
+                                <div class="p-3 d-inline-flex bg-white rounded">
+                                    <i class="fas fa-bible fa-4x text-primary"></i>
+                                </div>
+                            </div>
+                            <div class="feature-content d-flex flex-column">
+                                <h5 class="mb-4">Catequese</h5>
+                                <p class="mb-0">
+                                    <strong>Crianças:</strong> Sábado 10h-12h<br>
+                                    <strong>Jovens:</strong> Domingo 15h-17h<br>
+                                    <strong>Adultos:</strong> Terça 19h-20h30
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 wow fadeInUp" data-wow-delay="0.7s">
+                    <div class="row-cols-1 feature-item p-4">
+                        <div class="col-12">
+                            <div class="feature-icon mb-4">
+                                <div class="p-3 d-inline-flex bg-white rounded">
+                                    <i class="fas fa-hands-helping fa-4x text-primary"></i>
+                                </div>
+                            </div>
+                            <div class="feature-content d-flex flex-column">
+                                <h5 class="mb-4">Atendimento</h5>
+                                <p class="mb-0">
+                                    <strong>Secretaria:</strong> Seg-Sex 8h-12h e 14h-17h<br>
+                                    <strong>Pároco:</strong> Terça e Quinta 15h-17h<br>
+                                    <strong>Emergências:</strong> 24h pelo telefone
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Horários End -->
+
+    <!-- Sacramentos Start -->
+    <div class="container-fluid appointment py-5">
+        <div class="container py-5">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.2">
+                    <div class="section-title text-start">
+                        <h4 class="sub-title pe-3 mb-0">Vida Sacramental</h4>
+                        <h1 class="display-4 mb-4">Agende Seus Sacramentos</h1>
+                        <p class="mb-4">Na Paróquia Nossa Senhora das Dores, acompanhamos você em todos os momentos importantes da vida espiritual. Entre em contato para agendar a preparação e celebração dos sacramentos.</p>
+                        <div class="row g-4">
+                            <div class="col-sm-6">
+                                <div class="d-flex flex-column h-100">
+                                    <div class="mb-4">
+                                        <h5 class="mb-3"><i class="fa fa-check text-primary me-2"></i> Batismo</h5>
+                                        <p class="mb-0">Celebração mensal com preparação para pais e padrinhos.</p>
+                                    </div>
+                                    <div class="mb-4">
+                                        <h5 class="mb-3"><i class="fa fa-check text-primary me-2"></i> Eucaristia</h5>
+                                        <p class="mb-0">Primeira Comunhão após 2 anos de catequese.</p>
+                                    </div>
+                                    <div class="text-start mb-4">
+                                        <a href="#" class="btn btn-primary rounded-pill text-white py-3 px-5">Mais Informações</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="video h-100">
+                                    <img src="{% static 'img/batismo.jpg' %}" class="img-fluid rounded w-100 h-100" style="object-fit: cover;" alt="Celebração de Batismo">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.4s">
+                    <div class="appointment-form rounded p-5">
+                        <p class="fs-4 text-uppercase text-primary">Agendamento</p>
+                        <h1 class="display-5 mb-4">Solicitar Sacramentos</h1>
+                        <form>
+                            <div class="row gy-3 gx-4">
+                                <div class="col-xl-6">
+                                    <input type="text" class="form-control py-3 border-primary" placeholder="Seu Nome">
+                                </div>
+                                <div class="col-xl-6">
+                                    <input type="email" class="form-control py-3 border-primary" placeholder="Seu Email">
+                                </div>
+                                <div class="col-xl-6">
+                                    <input type="tel" class="form-control py-3 border-primary" placeholder="Telefone">
+                                </div>
+                                <div class="col-xl-6">
+                                    <select class="form-select py-3 border-primary" aria-label="Sacramento">
+                                        <option selected>Selecione o Sacramento</option>
+                                        <option value="1">Batismo</option>
+                                        <option value="2">Eucaristia</option>
+                                        <option value="3">Crisma</option>
+                                        <option value="4">Matrimônio</option>
+                                        <option value="5">Unção dos Enfermos</option>
+                                    </select>
+                                </div>
+                                <div class="col-xl-6">
+                                    <input type="date" class="form-control py-3 border-primary" placeholder="Data Desejada">
+                                </div>
+                                <div class="col-xl-6">
+                                    <input type="text" class="form-control py-3 border-primary" placeholder="Nome do Batizando/Noivo(a)">
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control border-primary" name="text" cols="30" rows="5" placeholder="Observações"></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="button" class="btn btn-primary text-white w-100 py-3 px-5">ENVIAR PEDIDO</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Sacramentos End -->
+
+    <!-- Equipe Pastoral Start -->
+    <div class="container-fluid team py-5">
+        <div class="container py-5">
+            <div class="section-title mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="sub-style">
+                    <h4 class="sub-title px-3 mb-0">Nossa Equipe</h4>
+                </div>
+                <h1 class="display-3 mb-4">Conheça Nossos Pastores</h1>
+                <p class="mb-0">Servidores dedicados que guiam nossa comunidade paroquial</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item rounded">
+                        <div class="team-img rounded-top h-100">
+                            <img src="{% static 'img/padre.jpg' %}" class="img-fluid rounded-top w-100" alt="Padre Pároco">
+                            <div class="team-icon d-flex justify-content-center">
+                                <a class="btn btn-square btn-primary text-white rounded-circle mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square btn-primary text-white rounded-circle mx-1" href=""><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-content text-center border border-primary border-top-0 rounded-bottom p-4">
+                            <h5>Pe. João Baptista</h5>
+                            <p class="mb-0">Pároco</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="team-item rounded">
+                        <div class="team-img rounded-top h-100">
+                            <img src="{% static 'img/vigario.jpg' %}" class="img-fluid rounded-top w-100" alt="Vigário Paroquial">
+                            <div class="team-icon d-flex justify-content-center">
+                                <a class="btn btn-square btn-primary text-white rounded-circle mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square btn-primary text-white rounded-circle mx-1" href=""><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-content text-center border border-primary border-top-0 rounded-bottom p-4">
+                            <h5>Pe. Miguel Fernandes</h5>
+                            <p class="mb-0">Vigário Paroquial</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="team-item rounded">
+                        <div class="team-img rounded-top h-100">
+                            <img src="{% static 'img/diacono.jpg' %}" class="img-fluid rounded-top w-100" alt="Diácono">
+                            <div class="team-icon d-flex justify-content-center">
+                                <a class="btn btn-square btn-primary text-white rounded-circle mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square btn-primary text-white rounded-circle mx-1" href=""><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-content text-center border border-primary border-top-0 rounded-bottom p-4">
+                            <h5>Dc. António da Silva</h5>
+                            <p class="mb-0">Diácono Permanente</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.7s">
+                    <div class="team-item rounded">
+                        <div class="team-img rounded-top h-100">
+                            <img src="{% static 'img/coordenadora.jpg' %}" class="img-fluid rounded-top w-100" alt="Coordenadora Pastoral">
+                            <div class="team-icon d-flex justify-content-center">
+                                <a class="btn btn-square btn-primary text-white rounded-circle mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square btn-primary text-white rounded-circle mx-1" href=""><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-content text-center border border-primary border-top-0 rounded-bottom p-4">
+                            <h5>Maria de Fátima</h5>
+                            <p class="mb-0">Coordenadora Pastoral</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Equipe Pastoral End -->
+
+    <!-- Testemunhos Start -->
+    <div class="container-fluid testimonial py-5 wow zoomInDown" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="section-title mb-5">
+                <div class="sub-style">
+                    <h4 class="sub-title text-white px-3 mb-0">Testemunhos</h4>
+                </div>
+                <h1 class="display-3 mb-4">O Que Dizem Nossos Fiéis</h1>
+            </div>
+            <div class="testimonial-carousel owl-carousel">
+                <div class="testimonial-item">
+                    <div class="testimonial-inner p-5">
+                        <div class="testimonial-inner-img mb-4">
+                            <img src="{% static 'img/testemunho1.jpg' %}" class="img-fluid rounded-circle" alt="Testemunho">
+                        </div>
+                        <p class="text-white fs-7">"Minha família e eu encontramos na Paróquia Nossa Senhora das Dores um verdadeiro lar espiritual. As celebrações são cheias de fervor e a comunidade é acolhedora. Meus filhos fizeram aqui a Primeira Comunhão e Crisma, momentos marcantes em nossas vidas."
+                        </p>
+                        <div class="text-center">
+                            <h5 class="mb-2">Carlos Manuel</h5>
+                            <p class="mb-2 text-white-50">Paroquiano há 15 anos</p>
+                            <div class="d-flex justify-content-center">
+                                <i class="fas fa-star text-secondary"></i>
+                                <i class="fas fa-star text-secondary"></i>
+                                <i class="fas fa-star text-secondary"></i>
+                                <i class="fas fa-star text-secondary"></i>
+                                <i class="fas fa-star text-secondary"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-inner p-5">
+                        <div class="testimonial-inner-img mb-4">
+                            <img src="{% static 'img/testemunho2.jpg' %}" class="img-fluid rounded-circle" alt="Testemunho">
+                        </div>
+                        <p class="text-white fs-7">"Quando cheguei ao Lubango, a Paróquia me acolheu como família. Participei da catequese de adultos e recebi os sacramentos. Hoje sou catequista e posso retribuir todo o bem que recebi. É uma comunidade viva e cheia do Espírito Santo!"
+                        </p>
+                        <div class="text-center">
+                            <h5 class="mb-2">Ana Paula</h5>
+                            <p class="mb-2 text-white-50">Catequista</p>
+                            <div class="d-flex justify-content-center">
+                                <i class="fas fa-star text-secondary"></i>
+                                <i class="fas fa-star text-secondary"></i>
+                                <i class="fas fa-star text-secondary"></i>
+                                <i class="fas fa-star text-secondary"></i>
+                                <i class="fas fa-star text-secondary"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-inner p-5">
+                        <div class="testimonial-inner-img mb-4">
+                            <img src="{% static 'img/testemunho3.jpg' %}" class="img-fluid rounded-circle" alt="Testemunho">
+                        </div>
+                        <p class="text-white fs-7">"Casei na Paróquia Nossa Senhora das Dores e foi uma cerimônia linda! A equipe nos acompanhou em todo o preparativo e a celebração foi muito especial. Continuamos participando ativamente da comunidade e somos gratos pelo apoio espiritual que recebemos."
+                        </p>
+                        <div class="text-center">
+                            <h5 class="mb-2">José e Catarina</h5>
+                            <p class="mb-2 text-white-50">Casados na paróquia</p>
+                            <div class="d-flex justify-content-center">
+                                <i class="fas fa-star text-secondary"></i>
+                                <i class="fas fa-star text-secondary"></i>
+                                <i class="fas fa-star text-secondary"></i>
+                                <i class="fas fa-star text-secondary"></i>
+                                <i class="fas fa-star text-secondary"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testemunhos End -->
+
+    <!-- Notícias Start -->
+    <div class="container-fluid blog py-5">
+        <div class="container py-5">
+            <div class="section-title mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="sub-style">
+                    <h4 class="sub-title px-3 mb-0">Notícias</h4>
+                </div>
+                <h1 class="display-3 mb-4">Acontece na Nossa Paróquia</h1>
+                <p class="mb-0">Fique por dentro das novidades e eventos da nossa comunidade</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="blog-item rounded">
+                        <div class="blog-img">
+                            <img src="{% static 'img/noticia1.jpg' %}" class="img-fluid w-100" alt="Retiro Espiritual">
+                        </div>
+                        <div class="blog-centent p-4">
+                            <div class="d-flex justify-content-between mb-4">
+                                <p class="mb-0 text-muted"><i class="fa fa-calendar-alt text-primary"></i> 15 Set 2023</p>
+                                <a href="#" class="text-muted"><span class="fa fa-comments text-primary"></span> 12 Comentários</a>
+                            </div>
+                            <a href="#" class="h4">Retiro Espiritual "Maria aos Pés da Cruz"</a>
+                            <p class="my-4">Nos dias 28 a 30 de outubro, teremos nosso retiro anual com o tema da compaixão de Maria. Inscrições abertas!</p>
+                            <a href="#" class="btn btn-primary rounded-pill text-white py-2 px-4 mb-1">Ler Mais</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="blog-item rounded">
+                        <div class="blog-img">
+                            <img src="{% static 'img/noticia2.jpg' %}" class="img-fluid w-100" alt="Campanha Solidária">
+                        </div>
+                        <div class="blog-centent p-4">
+                            <div class="d-flex justify-content-between mb-4">
+                                <p class="mb-0 text-muted"><i class="fa fa-calendar-alt text-primary"></i> 5 Set 2023</p>
+                                <a href="#" class="text-muted"><span class="fa fa-comments text-primary"></span> 8 Comentários</a>
+                            </div>
+                            <a href="#" class="h4">Campanha "Partilhar o Pão" Arrecada 2 Toneladas</a>
+                            <p class="my-4">Nossa campanha mensal de alimentos superou expectativas e beneficiará 50 famílias carentes do bairro.</p>
+                            <a href="#" class="btn btn-primary rounded-pill text-white py-2 px-4 mb-1">Ler Mais</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="blog-item rounded">
+                        <div class="blog-img">
+                            <img src="{% static 'img/noticia3.jpg' %}" class="img-fluid w-100" alt="Reforma da Igreja">
+                        </div>
+                        <div class="blog-centent p-4">
+                            <div class="d-flex justify-content-between mb-4">
+                                <p class="mb-0 text-muted"><i class="fa fa-calendar-alt text-primary"></i> 20 Ago 2023</p>
+                                <a href="#" class="text-muted"><span class="fa fa-comments text-primary"></span> 15 Comentários</a>
+                            </div>
+                            <a href="#" class="h4">Reforma do Altar-Mor Concluída</a>
+                            <p class="my-4">Após 3 meses de trabalhos, a restauração do altar principal foi concluída, preservando nossa história.</p>
+                            <a href="#" class="btn btn-primary rounded-pill text-white py-2 px-4 mb-1">Ler Mais</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 text-center wow fadeInUp" data-wow-delay="0.2s">
+                    <a href="#" class="btn btn-primary rounded-pill text-white py-3 px-5">Ver Todas Notícias</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Notícias End -->
+
+    {% endblock %}
